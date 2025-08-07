@@ -1,0 +1,39 @@
+body{
+    background: #fff;
+}
+
+a{
+  color: rgba(203, 203, 203, 0.745) !important;
+}
+
+header{
+  background-image: url(/website/assets/img/bg.jpg);
+  height: 550px;
+  background-position: center bottom;
+  background-size: cover;
+}
+
+.col-md-12{
+  padding: 0 18px 0px 18px;
+}
+
+.titulo1{
+  background: #fff;
+  font-size: 80px;
+/*   margin: 5rem 0 1rem 0; */
+}
+
+.titulo2{
+  background: #fff;
+  font-size: 37px;
+}
+
+form{
+  background-color:rgb(242, 242, 242);
+  background: #BDBDBD;
+}
+
+b{
+  color: #a2a0a0;
+  font-weight: 600;
+}
